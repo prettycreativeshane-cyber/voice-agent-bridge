@@ -1,0 +1,1 @@
+{"type":"intent","request_id":"note-0001","action":"save_demo_note","arguments":{"topic":"training","text":"Fictional practice note"}}

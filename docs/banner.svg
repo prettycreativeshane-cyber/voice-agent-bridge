@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-label="Voice Agent Bridge — A conversation is not permission.">
+ <defs><pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" stroke="#738496" stroke-opacity=".08" fill="none"/></pattern></defs>
+ <rect width="1200" height="330" rx="12" fill="#0b1016"/><rect width="1200" height="330" rx="12" fill="url(#grid)"/>
+ <path d="M44 38h84M44 38v45M1156 292h-84m84 0v-45" fill="none" stroke="#4edbe0" stroke-width="3"/>
+ <text x="72" y="85" font-family="ui-monospace,monospace" font-size="17" letter-spacing="4" fill="#8b9dab">SLEEPY HOLLOW / OPEN TOOLS / 05</text>
+ <text x="72" y="159" font-family="Arial,sans-serif" font-size="57" font-weight="700" letter-spacing="-1.5" fill="#f7f8fa">Voice Agent Bridge</text>
+ <text x="75" y="210" font-family="Arial,sans-serif" font-size="24" fill="#aab8c5">A conversation is not permission.</text>
+ <path d="M73 248h695" stroke="#334652"/><text x="74" y="281" font-family="ui-monospace,monospace" font-size="16" letter-spacing="2" fill="#4edbe0">OWN YOUR WORK. BREAK THE LOCK-IN.</text>
+ <circle cx="982" cy="165" r="122" fill="none" stroke="#44606d" stroke-opacity=".45"/><circle cx="982" cy="165" r="106" fill="none" stroke="#4edbe0" stroke-opacity=".22" stroke-dasharray="3 9"/>
+ <path d="M909 174h18l12-34 17 68 16-86 17 104 16-69 10 17h37 M1041 113v122" fill="none" stroke="#4edbe0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="1085" cy="231" r="5" fill="#4edbe0"/>
+ </svg>

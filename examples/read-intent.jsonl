@@ -1,0 +1,2 @@
+{"type":"intent","request_id":"hours-0001","action":"lookup_demo_hours","arguments":{"department":"studio"}}
+{"type":"intent","request_id":"hours-0001","action":"lookup_demo_hours","arguments":{"department":"studio"}}
